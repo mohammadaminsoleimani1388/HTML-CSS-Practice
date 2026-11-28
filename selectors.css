@@ -1,0 +1,45 @@
+h1, h2 {
+    color: green;
+}
+
+.book {
+    color: blue;
+}
+
+.book.special {
+    font-weight: bold;
+    color: red;
+}
+
+#main-title {
+    text-align: center;
+    background-color: lightgray;
+}
+
+.note strong {
+    color: orange;
+}
+
+.box p {
+    font-size: 22px;
+}
+
+.box > p {
+    color: red;
+}
+
+.book:hover {
+    background-color: lightyellow;
+}
+
+.book:first-child {
+    color: purple;
+}
+
+p { color: blue; }
+
+.note { color: green; }
+
+p.note { color: orange; }
+
+#msg { color: red; }
