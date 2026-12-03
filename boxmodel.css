@@ -1,0 +1,25 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f2f5;
+    font-family: Tahoma, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.card {
+    width: 300px;
+    padding: 20px;
+    border: 2px solid #b2bec3;
+    border-radius: 12px;
+    background-color: white;
+    margin: 20px auto;
+}
+
+.card.highlight {
+    border: 3px solid #e17055; 
+    padding: 30px;            
+    background-color: #fff0ed;  
+}
